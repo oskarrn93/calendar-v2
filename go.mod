@@ -1,6 +1,6 @@
 module github.com/oskarrn93/calendar-v2
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/arran4/golang-ical v0.4.0
